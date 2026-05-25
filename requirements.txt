@@ -1,0 +1,71 @@
+# ============================================================
+# Requirements for Arabic Text Classification Benchmark
+# ============================================================
+# Supports:
+# - RBF-SVM + TF-IDF
+# - Linear SVM + TF-IDF
+# - Logistic Regression + TF-IDF
+# - Naive Bayes + TF-IDF
+# - DNN + learned embeddings
+# - CNN-LSTM + learned embeddings
+# - Pretrained multilingual sentence embeddings + Logistic Regression
+# - AraBERT fine-tuned for classification
+# - GPT-2-medium fine-tuned for classification
+# ============================================================
+
+# -----------------------------
+# Core numerical/data libraries
+# -----------------------------
+numpy
+pandas
+scipy
+jinja2
+
+# -----------------------------
+# Classical ML and evaluation
+# -----------------------------
+scikit-learn
+joblib
+
+# -----------------------------
+# Visualization
+# -----------------------------
+matplotlib
+
+# -----------------------------
+# Arabic preprocessing / NLP utilities
+# -----------------------------
+nltk
+regex
+
+# -----------------------------
+# Deep learning: TensorFlow / Keras
+# Used by DNN and CNN-LSTM
+# -----------------------------
+tensorflow
+tf-keras
+
+# -----------------------------
+# PyTorch and Hugging Face
+# Used by AraBERT and GPT-2-medium fine-tuning
+# -----------------------------
+torch
+transformers
+accelerate
+datasets
+evaluate
+sympy
+
+# -----------------------------
+# Pretrained sentence embeddings
+# Used by Pretrained_Embeddings_LogReg
+# -----------------------------
+sentence-transformers
+
+# -----------------------------
+# System utilities / monitoring
+# -----------------------------
+psutil
+tqdm
+requests
+urllib3
